@@ -1,0 +1,88 @@
+.dashboard {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background: #2bbbad;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.sidebar li:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  padding: 30px;
+  background: #f4f6f8;
+}
+
+/* TABLE */
+.table {
+  background: white;
+  border-radius: 10px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #eee;
+  font-weight: bold;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-top: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.row:hover {
+  background: #f9f9f9;
+}
+
+.active-row {
+  background: #2bbbad;
+  color: white;
+}
+
+/* SELECT Y BOTÓN */
+select {
+  padding: 10px;
+  margin-right: 10px;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px;
+  border-radius: 8px;
+  background: #2bbbad;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #239b8d;
+}

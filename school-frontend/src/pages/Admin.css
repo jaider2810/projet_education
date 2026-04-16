@@ -1,0 +1,141 @@
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #2bb3a6, #2ca58d);
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.sidebar li {
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.sidebar li:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.logout {
+  margin-top: auto;
+  padding: 12px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+  background: #f5f6fa;
+}
+
+.content h1 {
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.form-card input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.table-header,
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.table-header {
+  font-weight: bold;
+  border-bottom: 2px solid #eee;
+}
+
+.row {
+  border-bottom: 1px solid #eee;
+}
+
+.table-3 > span {
+  flex: 1;
+}
+
+.actions-inline {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #2bbbad;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.secondary-btn {
+  background: #607d8b;
+}
+
+.danger-btn {
+  background: #d9534f;
+}
+
+.role {
+  padding: 4px 10px;
+  border-radius: 8px;
+  color: white;
+  width: fit-content;
+}
+
+.role.admin {
+  background: red;
+}
+
+.role.teacher {
+  background: blue;
+}
+
+.role.student {
+  background: green;
+}
